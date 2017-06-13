@@ -11,14 +11,14 @@ Alfphabet Condensed is a rough merge between Alfphabet II (condensed caps only) 
 
 ### Backstage
 
-> 2011/9/17 Benoit Brunel <<del datetime="2011-10-02T08:32:41+00:00">xxx</del>@gmail.com>:  
+> *2011/9/17 Benoit Brunel* <<del datetime="2011-10-02T08:32:41+00:00">xxx</del>@gmail.com>:  
 > Justement ça concerne l’article, j’ai besoin de quelques informations  
 > et je sais que tu as les réponses.  
 > Tu me disais que Michel Olive avait proposé un système de fonts pour…  
 > la SNCB ou la STIB ?  
 > Pour les deux, quel est le système en place? D’où vient-il? Belge?
 >
->>2011/10/2 Pierre Huyghebaert <<del datetime="2011-10-02T08:32:41+00:00">xxx</del>@speculoos.com>  
+>>*2011/10/2 Pierre Huyghebaert* <<del datetime="2011-10-02T08:32:41+00:00">xxx</del>@speculoos.com>  
 >>Michel Olyff a répondu à un appel de ce qui s’appelait le fond des routes, national, vers 1975.  
 >>Ils utilisaient jusque là des caractères que les planches appellaient Alfabet ou Alphabet selon la langue.  
 >>Il y avait le type I, II, III, IV et V soit des chasses différentes en majuscules et une “police” juste pour les minuscules!  
@@ -62,10 +62,10 @@ To do
 
 If you make modifications be sure to add your name (N), email (E), web-address (W) and description (D). This list is sorted by last name in alphabetical order. 
 
-N: Karl Bassil
+N: Karl Bassil  
 D: Typography
 
-N: Nadim Zablit
+N: Nadim Zablit  
 D: Typography
 
 N: Ludi Loiseau  
@@ -73,7 +73,7 @@ E: hello@ludi.be
 W: http://www.ludi.be  
 D: Typography
 
-N: Pierre Huyghebaert
-E: pierre@speculoos.com
-W: http://www.speculoos.com
+N: Pierre Huyghebaert  
+E: pierre@speculoos.com  
+W: http://www.speculoos.com  
 D: Typography
