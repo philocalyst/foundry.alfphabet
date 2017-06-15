@@ -1,5 +1,3 @@
-Alfphabet
-=========
 ![alfphabet_condensed_medor](http://ospublish.constantvzw.org/foundry/wp-content/uploads/alfphabet_condensed_medor.png)  
 ![](http://ospublish.constantvzw.org/foundry/wp-content/uploads/Alfphabet-IV-screen-small.png)
 
@@ -60,7 +58,8 @@ To do
 
 ## Acknowledgements
 
-If you make modifications be sure to add your name (N), email (E), web-address (W) and description (D). This list is sorted by last name in alphabetical order. 
+If you make modifications be sure to add your name (N), email (E), web-address (W) and description (D).  
+This list is sorted by last name in alphabetical order. 
 
 N: Karl Bassil  
 D: Typography
@@ -69,11 +68,11 @@ N: Nadim Zablit
 D: Typography
 
 N: Ludi Loiseau  
-E: hello@ludi.be  
-W: http://www.ludi.be  
+E: hello@ludi.be<br/>
+W: http://www.ludi.be<br/>
 D: Typography
 
 N: Pierre Huyghebaert  
-E: pierre@speculoos.com  
-W: http://www.speculoos.com  
+E: pierre@speculoos.com<br/>
+W: http://www.speculoos.com<br/>
 D: Typography
