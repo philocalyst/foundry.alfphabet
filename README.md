@@ -27,21 +27,19 @@ Alfphabet Condensed is a rough merge between Alfphabet II (condensed caps only) 
 
 ## Content of the directory
 
-Type-I
-	*Type-I Uppercase with Type-V lowercase
-		*UFO & OTF files
-		*SFD working file
-Type-III
-	*Type-III Uppercase with Type-V readapted-lowercase
-		*UFO & OTF files
-		*SFD working file
-Type-IV
-	*Type-IV Uppercase only
-		*UFO & OTF files
-		*SFD working file
-Fontlog  
+- Type-I (Actually Type-I Uppercase with Type-V lowercase)  
+    - UFO & OTF files
+    - SFD working file
+- Type-III (Actually Type-III Uppercase with Type-V readapted-lowercase)
+    - UFO & OTF files
+    - SFD working file
+- Type-IV (Type-IV is Uppercase only)
+    - UFO & OTF files
+    - SFD working file
 
-OFL Licence + FAQ  
+- Fontlog  
+
+- OFL Licence + FAQ  
 
 ## Known issues and future developments
 
@@ -49,14 +47,14 @@ To do
 
 ## Coverage
 
-Alfphabet Condensed currently provides the following Unicode coverage:
-	*Basic Latin: 95/95 
-	*Latin-1 Supplement: 95/96 
-	*Latin extended A: 3/128
+- Alfphabet Condensed currently provides the following Unicode coverage:
+    - Basic Latin: 95/95 
+    - Latin-1 Supplement: 95/96 
+    - Latin extended A: 3/128
 
-Alfphabet IV currently provides the following Unicode coverage:
-	*Basic Latin: 95/95 
-	*Latin-1 Supplement: 60/96 
+- Alfphabet IV currently provides the following Unicode coverage:
+    - Basic Latin: 95/95 
+    - Latin-1 Supplement: 60/96 
 
 ## Information for Contributors
 
@@ -83,7 +81,7 @@ D: Typography
 
 N: Ludi Loiseau  
 E: hello@ludi.be<br/>
-W: http://www.ludi.be
+W: http://www.ludi.be<br/>
 D: Typography
 
 N: Pierre Huyghebaert  
