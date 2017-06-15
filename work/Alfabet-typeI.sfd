@@ -15,6 +15,7 @@ sfntRevision: 0x00010000
 LayerCount: 2
 Layer: 0 1 "Arri+AOgA-re" 1
 Layer: 1 1 "Avant" 0
+PreferredKerning: 4
 XUID: [1021 962 1798745627 15188849]
 StyleMap: 0x0040
 FSType: 4
@@ -22,7 +23,7 @@ OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1190643657
-ModificationTime: 1497523275
+ModificationTime: 1497531710
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -503,47 +504,67 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 76 19 6
-BeginPrivate: 0
+WinInfo: 0 19 6
+BeginPrivate: 1
+BlueValues 23 [-14 0 591 602 712 727]
 EndPrivate
 Grid
-1223.40820312 221.201171875 m 4
- -771.637695312 361.876953125 l 1028
+546 1300 m 0
+ 546 -700 l 1024
+426 1300 m 0
+ 426 -700 l 1024
+190 1300 m 0
+ 190 -700 l 1024
+71 1300 m 0
+ 71 -700 l 1024
 EndSplineSet
 TeXData: 1 0 0 248513 124256 82837 619708 1048576 82837 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 BeginChars: 65539 185
 
 StartChar: .notdef
 Encoding: 65536 -1 0
+GlifName: _notdef
 Width: 500
 Flags: W
 LayerCount: 2
+Fore
+Validated: 1
 EndChar
 
 StartChar: .null
 Encoding: 65537 -1 1
+GlifName: _null
 Width: 0
 Flags: W
 LayerCount: 2
+Fore
+Validated: 1
 EndChar
 
 StartChar: nonmarkingreturn
 Encoding: 65538 -1 2
+GlifName: nonmarkingreturn
 Width: 237
 Flags: W
 LayerCount: 2
+Fore
+Validated: 1
 EndChar
 
 StartChar: space
 Encoding: 32 32 3
 AltUni2: 0000a0.ffffffff.0
+GlifName: space
 Width: 237
 Flags: W
 LayerCount: 2
+Fore
+Validated: 1
 EndChar
 
 StartChar: Acircumflex
 Encoding: 194 194 4
+GlifName: A_circumflex
 Width: 684
 Flags: W
 TtInstrs:
@@ -639,10 +660,12 @@ SplineSet
  426 741 l 1,16,-1
  335 831 l 1,11,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Adieresis
 Encoding: 196 196 5
+GlifName: A_dieresis
 Width: 684
 Flags: W
 TtInstrs:
@@ -741,10 +764,12 @@ SplineSet
  442 755 l 1,18,-1
  371 755 l 1,15,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Agrave
 Encoding: 192 192 6
+GlifName: A_grave
 Width: 684
 Flags: W
 TtInstrs:
@@ -838,10 +863,12 @@ SplineSet
  261 836 l 1,14,-1
  311 886 l 1,11,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Aring
 Encoding: 197 197 7
+GlifName: A_ring
 Width: 684
 Flags: W
 TtInstrs:
@@ -930,10 +957,12 @@ SplineSet
  269 249 l 1,10,-1
  415 249 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Atilde
 Encoding: 195 195 8
+GlifName: A_tilde
 Width: 684
 Flags: W
 TtInstrs:
@@ -1022,10 +1051,12 @@ SplineSet
  269 249 l 1,10,-1
  415 249 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: B
 Encoding: 66 66 9
+GlifName: B_
 Width: 617
 Flags: W
 TtInstrs:
@@ -1169,10 +1200,12 @@ SplineSet
  344 470 344 470 362 488 c 128,-1,40
  380 506 380 506 380 532 c 256,32,33
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: C
 Encoding: 67 67 10
+GlifName: C_
 Width: 617
 Flags: W
 TtInstrs:
@@ -1332,10 +1365,12 @@ SplineSet
  444 23 444 23 401 4.5 c 128,-1,43
  358 -14 358 -14 309 -14 c 256,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ccedilla
 Encoding: 199 199 11
+GlifName: C_cedilla
 Width: 617
 Flags: W
 TtInstrs:
@@ -1468,10 +1503,12 @@ SplineSet
  241 124 241 124 262.5 114.5 c 128,-1,46
  284 105 284 105 309 105 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: D
 Encoding: 68 68 12
+GlifName: D_
 Width: 617
 Flags: W
 TtInstrs:
@@ -1584,10 +1621,12 @@ SplineSet
  427 213 427 213 427 237 c 2,27,-1
  427 475 l 2,14,15
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: E
 Encoding: 69 69 13
+GlifName: E_
 Width: 536
 Flags: W
 TtInstrs:
@@ -1670,10 +1709,12 @@ SplineSet
  71 0 l 1,11,-1
  71 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Eacute
 Encoding: 201 201 14
+GlifName: E_acute
 Width: 536
 Flags: W
 TtInstrs:
@@ -1761,10 +1802,12 @@ SplineSet
  335 836 l 1,15,-1
  224 755 l 1,12,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ecircumflex
 Encoding: 202 202 15
+GlifName: E_circumflex
 Width: 536
 Flags: W
 TtInstrs:
@@ -1854,10 +1897,12 @@ SplineSet
  362 741 l 1,17,-1
  271 831 l 1,12,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Edieresis
 Encoding: 203 203 16
+GlifName: E_dieresis
 Width: 536
 Flags: W
 TtInstrs:
@@ -1950,10 +1995,12 @@ SplineSet
  375 755 l 1,19,-1
  304 755 l 1,16,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Egrave
 Encoding: 200 200 17
+GlifName: E_grave
 Width: 536
 Flags: W
 TtInstrs:
@@ -2041,10 +2088,12 @@ SplineSet
  189 836 l 1,15,-1
  239 886 l 1,12,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: F
 Encoding: 70 70 18
+GlifName: F_
 Width: 536
 Flags: W
 TtInstrs:
@@ -2118,10 +2167,12 @@ SplineSet
  71 0 l 1,9,-1
  71 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: G
 Encoding: 71 71 19
+GlifName: G_
 Width: 617
 Flags: W
 TtInstrs:
@@ -2290,10 +2341,12 @@ SplineSet
  444 23 444 23 401 4.5 c 128,-1,46
  358 -14 358 -14 309 -14 c 256,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: H
 Encoding: 72 72 20
+GlifName: H_
 Width: 617
 Flags: W
 TtInstrs:
@@ -2388,10 +2441,12 @@ SplineSet
  427 712 l 1,11,-1
  546 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: I
 Encoding: 73 73 21
+GlifName: I_
 Width: 261
 Flags: W
 TtInstrs:
@@ -2427,10 +2482,12 @@ SplineSet
  190 0 l 1,3,-1
  71 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Iacute
 Encoding: 205 205 22
+GlifName: I_acute
 Width: 261
 Flags: W
 TtInstrs:
@@ -2471,10 +2528,12 @@ SplineSet
  211 836 l 1,7,-1
  100 755 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Icircumflex
 Encoding: 206 206 23
+GlifName: I_circumflex
 Width: 261
 Flags: W
 TtInstrs:
@@ -2517,10 +2576,12 @@ SplineSet
  222 741 l 1,9,-1
  131 831 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Idieresis
 Encoding: 207 207 24
+GlifName: I_dieresis
 Width: 261
 Flags: W
 TtInstrs:
@@ -2566,10 +2627,12 @@ SplineSet
  234 755 l 1,11,-1
  163 755 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Igrave
 Encoding: 204 204 25
+GlifName: I_grave
 Width: 261
 Flags: W
 TtInstrs:
@@ -2610,111 +2673,37 @@ SplineSet
  55 836 l 1,7,-1
  105 886 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: J
 Encoding: 74 74 26
+GlifName: J_
 Width: 617
 Flags: W
-TtInstrs:
-PUSHW_1
- 25
-MDAP[rnd]
-PUSHW_1
- 21
-MDAP[rnd]
-PUSHW_2
- 0
- 2
-MIRP[rp0,rnd,grey]
-PUSHW_1
- 25
-SRP0
-PUSHW_1
- 10
-MDRP[rp0,grey]
-PUSHW_1
- 10
-MDAP[rnd]
-PUSHW_2
- 11
- 2
-MIRP[rp0,rnd,grey]
-PUSHW_1
- 0
-SRP0
-PUSHW_1
- 23
-MDRP[rp0,grey]
-PUSHW_1
- 0
-SRP0
-PUSHW_1
- 26
-MDRP[rp0,min,rnd,grey]
-SVTCA[y-axis]
-PUSHW_1
- 0
-RCVT
-IF
-PUSHW_1
- 5
-MDAP[rnd]
-ELSE
-PUSHW_2
- 5
- 3
-MIAP[no-rnd]
-EIF
-PUSHW_2
- 16
- 1
-MIRP[rp0,rnd,grey]
-NPUSHW
- 9
- 7
- 16
- 23
- 16
- 39
- 16
- 55
- 16
- 4
-DELTAP1
-IUP[y]
-IUP[x]
-EndTTInstrs
 LayerCount: 2
 Fore
 SplineSet
-546 223 m 1,0,1
- 546 174 546 174 527.5 131 c 128,-1,2
- 509 88 509 88 476.5 55.5 c 128,-1,3
- 444 23 444 23 401 4.5 c 128,-1,4
- 358 -14 358 -14 309 -14 c 256,5,6
- 260 -14 260 -14 216.5 4.5 c 128,-1,7
- 173 23 173 23 141 55.5 c 128,-1,8
- 109 88 109 88 90 131 c 128,-1,9
- 71 174 71 174 71 223 c 1,10,-1
- 190 223 l 1,11,12
- 190 199 190 199 199.5 177.5 c 128,-1,13
- 209 156 209 156 225 140 c 128,-1,14
- 241 124 241 124 262.5 114.5 c 128,-1,15
- 284 105 284 105 309 105 c 0,16,17
- 333 105 333 105 354.5 114.5 c 128,-1,18
- 376 124 376 124 392 140 c 128,-1,19
- 408 156 408 156 417.5 177.5 c 128,-1,20
- 427 199 427 199 427 223 c 2,21,-1
- 427 712 l 1,22,-1
- 546 712 l 1,23,-1
- 546 223 l 1,24,-1
- 546 223 l 1,0,1
+546 223 m 2,0,1
+ 546 125 546 125 476.5 55.5 c 128,-1,2
+ 407 -14 407 -14 309 -14 c 256,3,4
+ 209 -14 209 -14 140 56.5 c 128,-1,5
+ 71 127 71 127 71 223 c 1,6,-1
+ 190 223 l 1,7,8
+ 190 175 190 175 225 140 c 128,-1,9
+ 260 105 260 105 308.5 105 c 128,-1,10
+ 357 105 357 105 392 140 c 128,-1,11
+ 427 175 427 175 427 223 c 2,12,-1
+ 427 712 l 1,13,-1
+ 546 712 l 1,14,-1
+ 546 223 l 2,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: K
 Encoding: 75 75 27
+GlifName: K_
 Width: 617
 Flags: W
 TtInstrs:
@@ -2777,10 +2766,12 @@ SplineSet
  546 0 l 1,11,-1
  413 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: L
 Encoding: 76 76 28
+GlifName: L_
 Width: 536
 Flags: W
 TtInstrs:
@@ -2822,10 +2813,12 @@ SplineSet
  190 119 l 1,5,-1
  465 119 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: M
 Encoding: 77 77 29
+GlifName: M_
 Width: 617
 Flags: W
 TtInstrs:
@@ -2928,10 +2921,12 @@ SplineSet
  427 712 l 1,11,-1
  546 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: N
 Encoding: 78 78 30
+GlifName: N_
 Width: 617
 Flags: W
 TtInstrs:
@@ -3022,10 +3017,12 @@ SplineSet
  427 262 l 1,10,-1
  190 532 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ntilde
 Encoding: 209 209 31
+GlifName: N_tilde
 Width: 617
 Flags: W
 TtInstrs:
@@ -3116,10 +3113,12 @@ SplineSet
  427 262 l 1,10,-1
  190 532 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: O
 Encoding: 79 79 32
+GlifName: O_
 Width: 617
 Flags: W
 TtInstrs:
@@ -3262,10 +3261,12 @@ SplineSet
  444 23 444 23 401 4.5 c 128,-1,43
  358 -14 358 -14 309 -14 c 256,22,23
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: OE
 Encoding: 338 338 33
+GlifName: O_E_
 Width: 894
 Flags: W
 TtInstrs:
@@ -3506,10 +3507,12 @@ SplineSet
  415 689 415 689 429 674 c 1,55,-1
  429 712 l 1,22,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Oacute
 Encoding: 211 211 34
+GlifName: O_acute
 Width: 617
 Flags: W
 TtInstrs:
@@ -3657,10 +3660,12 @@ SplineSet
  381 836 l 1,47,-1
  270 755 l 1,44,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ocircumflex
 Encoding: 212 212 35
+GlifName: O_circumflex
 Width: 617
 Flags: W
 TtInstrs:
@@ -3831,10 +3836,12 @@ SplineSet
  400 741 l 1,49,-1
  309 831 l 1,44,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Odieresis
 Encoding: 214 214 36
+GlifName: O_dieresis
 Width: 617
 Flags: W
 TtInstrs:
@@ -3987,10 +3994,12 @@ SplineSet
  413 755 l 1,51,-1
  342 755 l 1,48,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ograve
 Encoding: 210 210 37
+GlifName: O_grave
 Width: 617
 Flags: W
 TtInstrs:
@@ -4138,10 +4147,12 @@ SplineSet
  237 836 l 1,47,-1
  287 886 l 1,44,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Otilde
 Encoding: 213 213 38
+GlifName: O_tilde
 Width: 617
 Flags: W
 TtInstrs:
@@ -4284,10 +4295,12 @@ SplineSet
  444 23 444 23 401 4.5 c 128,-1,43
  358 -14 358 -14 309 -14 c 256,22,23
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: P
 Encoding: 80 80 39
+GlifName: P_
 Width: 617
 Flags: W
 TtInstrs:
@@ -4408,10 +4421,12 @@ SplineSet
  510 614 510 614 528 572.5 c 128,-1,27
  546 531 546 531 546 484 c 256,13,14
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Q
 Encoding: 81 81 40
+GlifName: Q_
 Width: 617
 Flags: W
 TtInstrs:
@@ -4623,10 +4638,12 @@ SplineSet
  71 174 71 174 71 223 c 2,48,-1
  71 475 l 2,24,25
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: R
 Encoding: 82 82 41
+GlifName: R_
 Width: 617
 Flags: W
 TtInstrs:
@@ -4782,10 +4799,12 @@ SplineSet
  71 0 l 1,28,-1
  71 712 l 1,13,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: S
 Encoding: 83 83 42
+GlifName: S_
 Width: 617
 Flags: W
 TtInstrs:
@@ -4941,10 +4960,12 @@ SplineSet
  71 174 71 174 71 223 c 1,55,-1
  190 223 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: T
 Encoding: 84 84 43
+GlifName: T_
 Width: 574
 Flags: W
 TtInstrs:
@@ -5010,10 +5031,12 @@ SplineSet
  503 712 l 1,7,-1
  503 593 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: U
 Encoding: 85 85 44
+GlifName: U_
 Width: 617
 Flags: W
 TtInstrs:
@@ -5113,10 +5136,12 @@ SplineSet
  546 223 l 1,26,-1
  546 223 l 1,0,1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: Uacute
 Encoding: 218 218 45
+GlifName: U_acute
 Width: 617
 Flags: W
 TtInstrs:
@@ -5214,10 +5239,12 @@ SplineSet
  387 836 l 1,29,-1
  276 755 l 1,26,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ucircumflex
 Encoding: 219 219 46
+GlifName: U_circumflex
 Width: 617
 Flags: W
 TtInstrs:
@@ -5332,10 +5359,12 @@ SplineSet
  400 741 l 1,31,-1
  309 831 l 1,26,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Udieresis
 Encoding: 220 220 47
+GlifName: U_dieresis
 Width: 617
 Flags: W
 TtInstrs:
@@ -5438,10 +5467,12 @@ SplineSet
  413 755 l 1,33,-1
  342 755 l 1,30,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ugrave
 Encoding: 217 217 48
+GlifName: U_grave
 Width: 617
 Flags: W
 TtInstrs:
@@ -5539,10 +5570,12 @@ SplineSet
  225 836 l 1,29,-1
  275 886 l 1,26,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: V
 Encoding: 86 86 49
+GlifName: V_
 Width: 617
 Flags: W
 TtInstrs:
@@ -5593,10 +5626,12 @@ SplineSet
  368 0 l 1,6,-1
  249 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: W
 Encoding: 87 87 50
+GlifName: W_
 Width: 717
 Flags: W
 TtInstrs:
@@ -5647,90 +5682,38 @@ SplineSet
  358 163 l 1,11,-1
  299 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: X
 Encoding: 88 88 51
+GlifName: X_
 Width: 617
 Flags: W
-TtInstrs:
-PUSHW_3
- 2
- 6
- 3
-CALL
-PUSHW_3
- 4
- 6
- 2
-SRP1
-SRP2
-IP
-PUSHW_3
- 10
- 6
- 2
-SRP1
-SRP2
-IP
-PUSHW_1
- 2
-SRP0
-PUSHW_1
- 14
-MDRP[rp0,min,rnd,grey]
-SVTCA[y-axis]
-PUSHW_1
- 0
-RCVT
-IF
-PUSHW_1
- 2
-MDAP[rnd]
-ELSE
-PUSHW_2
- 2
- 3
-MIAP[no-rnd]
-EIF
-PUSHW_1
- 0
-RCVT
-IF
-PUSHW_1
- 5
-MDAP[rnd]
-ELSE
-PUSHW_2
- 5
- 3
-MIAP[no-rnd]
-EIF
-IUP[y]
-IUP[x]
-EndTTInstrs
 LayerCount: 2
 Fore
 SplineSet
-546 712 m 1,0,-1
- 374 356 l 1,1,-1
- 546 0 l 1,2,-1
- 416 0 l 1,3,-1
- 309 221 l 1,4,-1
- 202 0 l 1,5,-1
- 71 0 l 1,6,-1
- 243 356 l 1,7,-1
- 71 712 l 1,8,-1
- 202 712 l 1,9,-1
- 309 491 l 1,10,-1
- 416 712 l 1,11,-1
- 546 712 l 1,12,-1
- 546 712 l 1,0,-1
+546 712 m 5,0,-1
+ 546 712 l 5,1,-1
+ 416 712 l 5,2,-1
+ 309 491 l 5,3,-1
+ 202 712 l 5,4,-1
+ 71 712 l 5,5,-1
+ 243 356 l 5,6,-1
+ 71 0 l 5,7,-1
+ 202 0 l 5,8,-1
+ 309 221 l 5,9,-1
+ 416 0 l 5,10,-1
+ 546 0 l 5,11,-1
+ 374 356 l 5,12,-1
+ 546 712 l 5,0,-1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: Y
 Encoding: 89 89 52
+GlifName: Y_
 Width: 617
 Flags: W
 TtInstrs:
@@ -5778,10 +5761,12 @@ SplineSet
  546 712 l 1,8,-1
  368 356 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Ydieresis
 Encoding: 376 376 53
+GlifName: Y_dieresis
 Width: 617
 Flags: W
 TtInstrs:
@@ -5857,10 +5842,12 @@ SplineSet
  414 755 l 1,16,-1
  343 755 l 1,13,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Z
 Encoding: 90 90 54
+GlifName: Z_
 Width: 617
 Flags: W
 TtInstrs:
@@ -5957,10 +5944,12 @@ SplineSet
  546 712 l 1,9,-1
  546 593 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: a
 Encoding: 97 97 55
+GlifName: a
 Width: 534
 Flags: W
 TtInstrs:
@@ -6163,10 +6152,12 @@ SplineSet
  192 165 192 165 214 143 c 128,-1,47
  236 121 236 121 267 121 c 256,36,37
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: aacute
 Encoding: 225 225 56
+GlifName: aacute
 Width: 534
 Flags: W
 TtInstrs:
@@ -6374,10 +6365,12 @@ SplineSet
  366 721 l 1,51,-1
  255 640 l 1,48,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: acircumflex
 Encoding: 226 226 57
+GlifName: acircumflex
 Width: 534
 Flags: W
 TtInstrs:
@@ -6593,10 +6586,12 @@ SplineSet
  368 629 l 1,53,-1
  277 719 l 1,48,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: acute
 Encoding: 180 180 58
+GlifName: acute
 Width: 805
 Flags: W
 TtInstrs:
@@ -6618,10 +6613,12 @@ SplineSet
  335 836 l 1,3,-1
  224 755 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: adieresis
 Encoding: 228 228 59
+GlifName: adieresis
 Width: 534
 Flags: W
 TtInstrs:
@@ -6834,10 +6831,12 @@ SplineSet
  383 650 l 1,55,-1
  312 650 l 1,52,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ae
 Encoding: 230 230 60
+GlifName: ae
 Width: 805
 Flags: W
 TtInstrs:
@@ -7089,10 +7088,12 @@ SplineSet
  192 154 192 154 214 132 c 128,-1,79
  236 110 236 110 267 110 c 256,68,69
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: agrave
 Encoding: 224 224 61
+GlifName: agrave
 Width: 534
 Flags: W
 TtInstrs:
@@ -7309,10 +7310,12 @@ SplineSet
  200 721 l 1,51,-1
  250 771 l 1,48,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: aring
 Encoding: 229 229 62
+GlifName: aring
 Width: 534
 Flags: W
 TtInstrs:
@@ -7477,10 +7480,12 @@ LayerCount: 2
 Fore
 Refer: 85 176 N 1 0 0 1 79.5 238 2
 Refer: 55 97 N 1 0 0 1 0 0 3
+Validated: 98305
 EndChar
 
 StartChar: asciicircum
 Encoding: 94 94 63
+GlifName: asciicircum
 Width: 385
 Flags: W
 TtInstrs:
@@ -7514,16 +7519,18 @@ SplineSet
  314 778 l 1,1,-1
  193 897 l 1,2,-1
  314 778 l 1,3,-1
- 284 748 l 1,4,-1
+ 284 748 l 5,4,-1
  193 837 l 1,5,-1
  103 748 l 1,6,-1
  71 778 l 1,7,-1
  193 897 l 1,0,-1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: asciitilde
 Encoding: 126 126 64
+GlifName: asciitilde
 Width: 604
 Flags: W
 TtInstrs:
@@ -7588,10 +7595,12 @@ SplineSet
  116 190 116 190 107 177 c 1,33,-1
  71 239 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: asterisk
 Encoding: 42 42 65
+GlifName: asterisk
 Width: 350
 Flags: W
 TtInstrs:
@@ -7698,10 +7707,12 @@ SplineSet
  145 416 l 1,17,-1
  145 513 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: at
 Encoding: 64 64 66
+GlifName: at
 Width: 913
 Flags: W
 TtInstrs:
@@ -7899,10 +7910,12 @@ SplineSet
  397 316 397 316 389.5 298.5 c 128,-1,114
  382 281 382 281 382 261 c 256,95,96
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: atilde
 Encoding: 227 227 67
+GlifName: atilde
 Width: 534
 Flags: W
 TtInstrs:
@@ -8067,10 +8080,12 @@ LayerCount: 2
 Fore
 Refer: 64 126 N 1 0 0 1 -21 485 2
 Refer: 55 97 N 1 0 0 1 0 0 3
+Validated: 98305
 EndChar
 
 StartChar: b
 Encoding: 98 98 68
+GlifName: b
 Width: 505
 Flags: W
 LayerCount: 2
@@ -8106,10 +8121,12 @@ SplineSet
  313 156 313 156 313 182 c 2,34,-1
  313 410 l 2,21,22
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: backslash
 Encoding: 92 92 69
+GlifName: backslash
 Width: 833
 Flags: W
 TtInstrs:
@@ -8152,10 +8169,12 @@ SplineSet
  247 -6 l 1,3,-1
  8 718 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: bar
 Encoding: 124 124 70
+GlifName: bar
 Width: 267
 Flags: W
 TtInstrs:
@@ -8184,10 +8203,12 @@ SplineSet
  90 -250 l 1,3,-1
  90 750 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: braceleft
 Encoding: 123 123 71
+GlifName: braceleft
 Width: 370
 Flags: W
 TtInstrs:
@@ -8279,10 +8300,12 @@ SplineSet
  188 351 188 351 175.5 340 c 128,-1,46
  163 329 163 329 159 326 c 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: braceright
 Encoding: 125 125 72
+GlifName: braceright
 Width: 370
 Flags: W
 TtInstrs:
@@ -8374,10 +8397,12 @@ SplineSet
  182 301 182 301 194 312 c 128,-1,46
  206 323 206 323 211 326 c 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: bracketleft
 Encoding: 91 91 73
+GlifName: bracketleft
 Width: 287
 Flags: W
 TtInstrs:
@@ -8424,10 +8449,12 @@ SplineSet
  252 -62 l 1,7,-1
  70 -62 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: bracketright
 Encoding: 93 93 74
+GlifName: bracketright
 Width: 287
 Flags: W
 TtInstrs:
@@ -8483,10 +8510,12 @@ SplineSet
  35 750 l 1,7,-1
  217 750 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: bullet
 Encoding: 8226 8226 75
+GlifName: bullet
 Width: 499
 Flags: W
 TtInstrs:
@@ -8521,10 +8550,12 @@ SplineSet
  100 254 100 254 86 286.5 c 128,-1,19
  72 319 72 319 72 356 c 256,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: c
 Encoding: 99 99 76
+GlifName: c
 Width: 505
 Flags: W
 TtInstrs:
@@ -8667,10 +8698,12 @@ SplineSet
  313 146 313 146 313 171 c 1,35,-1
  434 171 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: caron
 Encoding: 711 711 77
+GlifName: caron
 Width: 383
 Flags: W
 TtInstrs:
@@ -8698,10 +8731,12 @@ SplineSet
  312 868 l 1,5,-1
  191 747 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ccedilla
 Encoding: 231 231 78
+GlifName: ccedilla
 Width: 505
 Flags: W
 TtInstrs:
@@ -8826,10 +8861,12 @@ SplineSet
  192 146 192 146 209.5 128.5 c 128,-1,38
  227 111 227 111 253 111 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: cedilla
 Encoding: 184 184 79
+GlifName: cedilla
 Width: 5
 Flags: W
 TtInstrs:
@@ -8863,10 +8900,12 @@ SplineSet
  95 -90 l 1,3,-1
  48 -90 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: circumflex
 Encoding: 710 710 80
+GlifName: circumflex
 Width: 805
 Flags: W
 TtInstrs:
@@ -8889,10 +8928,12 @@ SplineSet
  400 741 l 1,5,-1
  309 831 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: colon
 Encoding: 58 58 81
+GlifName: colon
 Width: 261
 Flags: W
 TtInstrs:
@@ -8958,10 +8999,12 @@ SplineSet
  190 257 l 5,7,-1
  71 257 l 5,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: comma
 Encoding: 44 44 82
+GlifName: comma
 Width: 261
 Flags: W
 TtInstrs:
@@ -8983,10 +9026,12 @@ SplineSet
  190 0 l 1,3,-1
  71 -59 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: copyright
 Encoding: 169 169 83
+GlifName: copyright
 Width: 518
 Flags: W
 TtInstrs:
@@ -9232,10 +9277,12 @@ SplineSet
  314 467 314 467 297.5 450 c 128,-1,75
  281 433 281 433 257 433 c 0,48,49
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: d
 Encoding: 100 100 84
+GlifName: d
 Width: 505
 Flags: W
 TtInstrs:
@@ -9421,10 +9468,12 @@ SplineSet
  192 435 192 435 192 410 c 2,34,-1
  192 182 l 2,21,22
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: degree
 Encoding: 176 176 85
+GlifName: degree
 Width: 403
 Flags: W
 TtInstrs:
@@ -9559,10 +9608,12 @@ SplineSet
  274 526 274 526 281 541.5 c 128,-1,37
  288 557 288 557 288 575 c 0,20,21
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: dieresis
 Encoding: 168 168 86
+GlifName: dieresis
 Width: 4
 Flags: W
 TtInstrs:
@@ -9631,10 +9682,12 @@ SplineSet
  310 755 l 1,7,-1
  239 755 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: divide
 Encoding: 247 247 87
+GlifName: divide
 Width: 624
 Flags: W
 LayerCount: 2
@@ -9658,10 +9711,12 @@ SplineSet
  71 363 l 1,13,-1
  362 363 l 1,8,-1
 EndSplineSet
+Validated: 524289
 EndChar
 
 StartChar: dotaccent
 Encoding: 729 729 88
+GlifName: dotaccent
 Width: 335
 Flags: W
 TtInstrs:
@@ -9701,10 +9756,12 @@ SplineSet
  107 651 l 1,3,-1
  107 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: dotlessi
 Encoding: 305 305 89
+GlifName: dotlessi
 Width: 263
 Flags: W
 TtInstrs:
@@ -9740,10 +9797,12 @@ SplineSet
  192 0 l 1,3,-1
  71 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: e
 Encoding: 101 101 90
+GlifName: e
 Width: 534
 Flags: W
 TtInstrs:
@@ -9897,10 +9956,12 @@ SplineSet
  342 385 l 1,39,-1
  342 406 l 2,31,32
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: eacute
 Encoding: 233 233 91
+GlifName: eacute
 Width: 534
 Flags: W
 TtInstrs:
@@ -10068,10 +10129,12 @@ SplineSet
  336 721 l 1,43,-1
  225 640 l 1,40,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ecircumflex
 Encoding: 234 234 92
+GlifName: ecircumflex
 Width: 534
 Flags: W
 TtInstrs:
@@ -10232,10 +10295,12 @@ SplineSet
  355 629 l 1,45,-1
  264 719 l 1,40,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: edieresis
 Encoding: 235 235 93
+GlifName: edieresis
 Width: 534
 Flags: W
 TtInstrs:
@@ -10399,10 +10464,12 @@ SplineSet
  369 650 l 1,47,-1
  298 650 l 1,44,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: egrave
 Encoding: 232 232 94
+GlifName: egrave
 Width: 534
 Flags: W
 TtInstrs:
@@ -10561,10 +10628,12 @@ SplineSet
  183 721 l 1,43,-1
  233 771 l 1,40,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: eight
 Encoding: 56 56 95
+GlifName: eight
 Width: 617
 Flags: W
 TtInstrs:
@@ -10750,10 +10819,12 @@ SplineSet
  278 608 278 608 256.5 586.5 c 128,-1,63
  235 565 235 565 235 534 c 0,52,53
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ellipsis
 Encoding: 8230 8230 96
+GlifName: ellipsis
 Width: 783
 Flags: W
 TtInstrs:
@@ -10926,10 +10997,12 @@ SplineSet
  712 0 l 1,11,-1
  593 0 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: emdash
 Encoding: 8212 8212 97
+GlifName: emdash
 Width: 1000
 Flags: W
 TtInstrs:
@@ -10952,10 +11025,12 @@ SplineSet
  0 217 l 1,3,-1
  0 334 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: endash
 Encoding: 8211 8211 98
+GlifName: endash
 Width: 613
 Flags: W
 TtInstrs:
@@ -10978,10 +11053,12 @@ SplineSet
  601 217 l 1,3,-1
  12 217 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: equal
 Encoding: 61 61 99
+GlifName: equal
 Width: 624
 Flags: W
 TtInstrs:
@@ -11047,10 +11124,12 @@ SplineSet
  553 163 l 1,15,-1
  363 163 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: exclam
 Encoding: 33 33 100
+GlifName: exclam
 Width: 263
 Flags: W
 TtInstrs:
@@ -11102,10 +11181,12 @@ SplineSet
  192 0 l 1,7,-1
  73 0 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: f
 Encoding: 102 102 101
+GlifName: f
 Width: 505
 Flags: W
 TtInstrs:
@@ -11200,10 +11281,12 @@ SplineSet
  434 579 434 579 434 541 c 1,23,-1
  314 541 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: fi
 Encoding: 64257 64257 102
+GlifName: fi
 Width: 505
 Flags: W
 TtInstrs:
@@ -11355,12 +11438,14 @@ SplineSet
  434 579 434 579 434 541 c 5,27,-1
  313 541 l 5,4,5
 EndSplineSet
+Validated: 1
 LCarets2: 1 0
 Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f i
 EndChar
 
 StartChar: five
 Encoding: 53 53 103
+GlifName: five
 Width: 617
 Flags: W
 TtInstrs:
@@ -11522,10 +11607,12 @@ SplineSet
  211 510 211 510 233.5 514 c 128,-1,39
  256 518 256 518 280 518 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: f_l
 Encoding: 64258 64258 104
+GlifName: f_l
 Width: 505
 GlyphClass: 3
 Flags: W
@@ -11642,12 +11729,13 @@ SplineSet
  434 0 l 5,19,-1
  313 0 l 5,16,-1
 EndSplineSet
-LCarets2: 1 0
+Validated: 1
 Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f l
 EndChar
 
 StartChar: four
 Encoding: 52 52 105
+GlifName: four
 Width: 617
 Flags: W
 TtInstrs:
@@ -11730,10 +11818,12 @@ SplineSet
  215 249 l 1,13,-1
  389 249 l 1,11,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: g
 Encoding: 103 103 106
+GlifName: g
 Width: 505
 Flags: W
 TtInstrs:
@@ -11950,10 +12040,12 @@ SplineSet
  192 156 192 156 209.5 138.5 c 128,-1,47
  227 121 227 121 253 121 c 0,34,35
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: grave
 Encoding: 96 96 107
+GlifName: grave
 Width: 805
 Flags: W
 TtInstrs:
@@ -11975,10 +12067,12 @@ SplineSet
  189 836 l 1,3,-1
  239 886 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: greater
 Encoding: 62 62 108
+GlifName: greater
 Width: 613
 Flags: W
 TtInstrs:
@@ -12011,10 +12105,12 @@ SplineSet
  71 28 l 1,6,-1
  71 130 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: guillemotleft
 Encoding: 171 171 109
+GlifName: guillemotleft
 Width: 614
 Flags: W
 TtInstrs:
@@ -12052,10 +12148,12 @@ SplineSet
  544 435 l 1,11,-1
  419 310 l 1,6,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: guillemotright
 Encoding: 187 187 110
+GlifName: guillemotright
 Width: 614
 Flags: W
 TtInstrs:
@@ -12093,10 +12191,12 @@ SplineSet
  70 435 l 1,11,-1
  70 560 l 1,6,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: h
 Encoding: 104 104 111
+GlifName: h
 Width: 505
 Flags: W
 TtInstrs:
@@ -12230,10 +12330,12 @@ SplineSet
  192 581 l 1,19,20
  219 591 219 591 253 591 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: hyphen
 Encoding: 45 45 112
+GlifName: hyphen
 Width: 617
 Flags: W
 TtInstrs:
@@ -12267,10 +12369,12 @@ SplineSet
  546 256 l 1,3,-1
  71 256 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: i
 Encoding: 105 105 113
+GlifName: i
 Width: 263
 Flags: W
 TtInstrs:
@@ -12343,10 +12447,12 @@ SplineSet
  192 0 l 1,7,-1
  71 0 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: iacute
 Encoding: 237 237 114
+GlifName: iacute
 Width: 264
 Flags: W
 TtInstrs:
@@ -12387,10 +12493,12 @@ SplineSet
  208 721 l 1,7,-1
  97 640 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: icircumflex
 Encoding: 238 238 115
+GlifName: icircumflex
 Width: 264
 Flags: W
 TtInstrs:
@@ -12433,10 +12541,12 @@ SplineSet
  224 629 l 1,9,-1
  133 719 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: idieresis
 Encoding: 239 239 116
+GlifName: idieresis
 Width: 264
 Flags: W
 TtInstrs:
@@ -12482,10 +12592,12 @@ SplineSet
  235 650 l 1,11,-1
  164 650 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: igrave
 Encoding: 236 236 117
+GlifName: igrave
 Width: 264
 Flags: W
 TtInstrs:
@@ -12526,10 +12638,12 @@ SplineSet
  61 721 l 1,7,-1
  111 771 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: j
 Encoding: 106 106 118
+GlifName: j
 Width: 452
 Flags: W
 TtInstrs:
@@ -12610,10 +12724,12 @@ SplineSet
  96 -153 96 -153 71 -128 c 1,20,-1
  157 -43 l 1,4,5
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: k
 Encoding: 107 107 119
+GlifName: k
 Width: 541
 Flags: W
 TtInstrs:
@@ -12675,10 +12791,12 @@ SplineSet
  281 390 l 1,10,-1
  470 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: l
 Encoding: 108 108 120
+GlifName: l
 Width: 263
 Flags: W
 TtInstrs:
@@ -12714,10 +12832,12 @@ SplineSet
  192 0 l 1,3,-1
  71 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: less
 Encoding: 60 60 121
+GlifName: less
 Width: 613
 Flags: W
 TtInstrs:
@@ -12750,10 +12870,12 @@ SplineSet
  542 131 l 1,6,-1
  542 29 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: m
 Encoding: 109 109 122
+GlifName: m
 Width: 748
 Flags: W
 TtInstrs:
@@ -12938,10 +13060,12 @@ SplineSet
  398 567 398 567 429 579 c 128,-1,35
  460 591 460 591 495 591 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: n
 Encoding: 110 110 123
+GlifName: n
 Width: 505
 Flags: W
 TtInstrs:
@@ -13088,10 +13212,12 @@ SplineSet
  192 581 l 1,19,20
  219 591 219 591 253 591 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: nine
 Encoding: 57 57 124
+GlifName: nine
 Width: 617
 Flags: W
 TtInstrs:
@@ -13285,10 +13411,12 @@ SplineSet
  546 538 546 538 546 489 c 2,60,-1
  546 223 l 2,20,21
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ntilde
 Encoding: 241 241 125
+GlifName: ntilde
 Width: 505
 Flags: W
 TtInstrs:
@@ -13417,10 +13545,12 @@ LayerCount: 2
 Fore
 Refer: 64 126 N 1 0 0 1 -49.5 485 2
 Refer: 123 110 N 1 0 0 1 0 0 3
+Validated: 98305
 EndChar
 
 StartChar: numbersign
 Encoding: 35 35 126
+GlifName: numbersign
 Width: 678
 Flags: W
 TtInstrs:
@@ -13558,10 +13688,12 @@ SplineSet
  404 445 l 1,31,-1
  289 445 l 1,28,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: o
 Encoding: 111 111 127
+GlifName: o
 Width: 506
 Flags: W
 TtInstrs:
@@ -13702,10 +13834,12 @@ SplineSet
  315 146 315 146 315 171 c 2,35,-1
  315 420 l 2,22,23
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: oacute
 Encoding: 243 243 128
+GlifName: oacute
 Width: 506
 Flags: W
 TtInstrs:
@@ -13860,10 +13994,12 @@ SplineSet
  316 721 l 1,39,-1
  205 640 l 1,36,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ocircumflex
 Encoding: 244 244 129
+GlifName: ocircumflex
 Width: 506
 Flags: W
 TtInstrs:
@@ -14011,10 +14147,12 @@ SplineSet
  343 629 l 1,41,-1
  252 719 l 1,36,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: odieresis
 Encoding: 246 246 130
+GlifName: odieresis
 Width: 506
 Flags: W
 TtInstrs:
@@ -14165,10 +14303,12 @@ SplineSet
  360 650 l 1,43,-1
  289 650 l 1,40,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: oe
 Encoding: 339 339 131
+GlifName: oe
 Width: 776
 Flags: W
 TtInstrs:
@@ -14368,10 +14508,12 @@ SplineSet
  313 146 313 146 313 171 c 2,65,-1
  313 420 l 2,52,53
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ograve
 Encoding: 242 242 132
+GlifName: ograve
 Width: 506
 Flags: W
 TtInstrs:
@@ -14517,10 +14659,12 @@ SplineSet
  185 721 l 1,39,-1
  235 771 l 1,36,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: one
 Encoding: 49 49 133
+GlifName: one
 Width: 342
 Flags: W
 TtInstrs:
@@ -14571,10 +14715,12 @@ SplineSet
  71 645 l 1,6,-1
  152 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ordmasculine
 Encoding: 186 186 134
+GlifName: ordmasculine
 Width: 325
 Flags: W
 TtInstrs:
@@ -14721,10 +14867,12 @@ SplineSet
  97 615 97 615 95 602 c 128,-1,51
  93 589 93 589 93 562 c 256,32,33
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: otilde
 Encoding: 245 245 135
+GlifName: otilde
 Width: 505
 Flags: W
 TtInstrs:
@@ -14865,10 +15013,12 @@ SplineSet
  314 146 314 146 314 171 c 2,35,-1
  314 420 l 2,22,23
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: p
 Encoding: 112 112 136
+GlifName: p
 Width: 505
 Flags: W
 TtInstrs:
@@ -15053,10 +15203,12 @@ SplineSet
  313 156 313 156 313 182 c 2,36,-1
  313 410 l 2,23,24
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: parenleft
 Encoding: 40 40 137
+GlifName: parenleft
 Width: 278
 Flags: W
 TtInstrs:
@@ -15117,10 +15269,12 @@ SplineSet
  213 -7 213 -7 258 -102 c 1,17,-1
  218 -102 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: parenright
 Encoding: 41 41 138
+GlifName: parenright
 Width: 278
 Flags: W
 TtInstrs:
@@ -15187,10 +15341,12 @@ SplineSet
  65 617 65 617 20 712 c 1,17,-1
  60 712 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: period
 Encoding: 46 46 139
+GlifName: period
 Width: 261
 Flags: W
 TtInstrs:
@@ -15230,10 +15386,12 @@ SplineSet
  190 0 l 1,3,-1
  71 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: plus
 Encoding: 43 43 140
+GlifName: plus
 Width: 624
 Flags: W
 TtInstrs:
@@ -15306,10 +15464,12 @@ SplineSet
  553 263 l 1,11,-1
  363 263 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: plusminus
 Encoding: 177 177 141
+GlifName: plusminus
 Width: 624
 Flags: W
 TtInstrs:
@@ -15404,10 +15564,12 @@ SplineSet
  552 0 l 1,15,-1
  72 0 l 1,12,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: q
 Encoding: 113 113 142
+GlifName: q
 Width: 505
 Flags: W
 TtInstrs:
@@ -15593,10 +15755,12 @@ SplineSet
  192 435 192 435 192 410 c 2,34,-1
  192 182 l 2,21,22
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: question
 Encoding: 63 63 143
+GlifName: question
 Width: 462
 Flags: W
 TtInstrs:
@@ -15795,10 +15959,12 @@ SplineSet
  170 0 l 1,39,-1
  170 102 l 1,36,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: questiondown
 Encoding: 191 191 144
+GlifName: questiondown
 Width: 463
 Flags: W
 TtInstrs:
@@ -15960,10 +16126,12 @@ SplineSet
  192 405 l 1,39,-1
  192 507 l 1,36,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quotedbl
 Encoding: 34 34 145
+GlifName: quotedbl
 Width: 439
 Flags: W
 TtInstrs:
@@ -16013,10 +16181,12 @@ SplineSet
  368 594 l 1,7,-1
  249 534 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quotedblbase
 Encoding: 8222 8222 146
+GlifName: quotedblbase
 Width: 341
 Flags: W
 TtInstrs:
@@ -16079,10 +16249,12 @@ SplineSet
  306 -16 l 1,7,-1
  201 -76 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quotedblleft
 Encoding: 8220 8220 147
+GlifName: quotedblleft
 Width: 355
 Flags: W
 TtInstrs:
@@ -16165,10 +16337,12 @@ SplineSet
  42 652 l 1,7,-1
  147 712 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quotedblright
 Encoding: 8221 8221 148
+GlifName: quotedblright
 Width: 355
 Flags: W
 TtInstrs:
@@ -16251,10 +16425,12 @@ SplineSet
  313 594 l 1,7,-1
  208 534 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quoteleft
 Encoding: 8216 8216 149
+GlifName: quoteleft
 Width: 249
 Flags: W
 TtInstrs:
@@ -16293,10 +16469,12 @@ SplineSet
  71 652 l 1,3,-1
  178 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quoteright
 Encoding: 8217 8217 150
+GlifName: quoteright
 Width: 249
 Flags: W
 TtInstrs:
@@ -16335,10 +16513,12 @@ SplineSet
  178 594 l 1,3,-1
  71 534 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quotesinglbase
 Encoding: 8218 8218 151
+GlifName: quotesinglbase
 Width: 249
 Flags: W
 TtInstrs:
@@ -16367,10 +16547,12 @@ SplineSet
  178 -14 l 1,3,-1
  71 -74 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quotesingle
 Encoding: 39 39 152
+GlifName: quotesingle
 Width: 245
 Flags: W
 LayerCount: 2
@@ -16382,10 +16564,12 @@ SplineSet
  174 534 l 1,3,-1
  71 534 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: r
 Encoding: 114 114 153
+GlifName: r
 Width: 505
 Flags: W
 TtInstrs:
@@ -16517,10 +16701,12 @@ SplineSet
  434 447 434 447 434 410 c 1,18,-1
  313 410 l 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: registered
 Encoding: 174 174 154
+GlifName: registered
 Width: 518
 Flags: W
 TtInstrs:
@@ -16825,10 +17011,12 @@ SplineSet
  202 435 l 1,70,-1
  202 610 l 1,57,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: s
 Encoding: 115 115 155
+GlifName: s
 Width: 534
 Flags: W
 TtInstrs:
@@ -16978,10 +17166,12 @@ SplineSet
  217 410 217 410 232 395.5 c 128,-1,49
  247 381 247 381 267 381 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: semicolon
 Encoding: 59 59 156
+GlifName: semicolon
 Width: 261
 Flags: W
 TtInstrs:
@@ -17027,10 +17217,12 @@ SplineSet
  190 257 l 1,7,-1
  71 257 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: seven
 Encoding: 55 55 157
+GlifName: seven
 Width: 617
 Flags: W
 TtInstrs:
@@ -17094,10 +17286,12 @@ SplineSet
  208 0 l 1,6,-1
  71 0 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: six
 Encoding: 54 54 158
+GlifName: six
 Width: 617
 Flags: W
 TtInstrs:
@@ -17293,10 +17487,12 @@ SplineSet
  71 174 71 174 71 223 c 2,60,-1
  71 489 l 2,20,21
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: slash
 Encoding: 47 47 159
+GlifName: slash
 Width: 333
 Flags: W
 TtInstrs:
@@ -17339,10 +17535,12 @@ SplineSet
  8 -6 l 1,3,-1
  247 718 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: Aacute
 Encoding: 193 193 160
+GlifName: A_acute
 Width: 684
 Flags: W
 TtInstrs:
@@ -17436,10 +17634,12 @@ SplineSet
  410 836 l 1,14,-1
  299 755 l 1,11,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: sterling
 Encoding: 163 163 161
+GlifName: sterling
 Width: 584
 Flags: W
 LayerCount: 2
@@ -17496,10 +17696,12 @@ SplineSet
  72 300 l 1,64,-1
  72 366 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: t
 Encoding: 116 116 162
+GlifName: t
 Width: 456
 Flags: W
 TtInstrs:
@@ -17594,10 +17796,12 @@ SplineSet
  71 133 71 133 71 171 c 2,21,-1
  71 712 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: three
 Encoding: 51 51 163
+GlifName: three
 Width: 617
 Flags: W
 TtInstrs:
@@ -17716,10 +17920,12 @@ SplineSet
  397 593 l 1,29,-1
  133 593 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: trademark
 Encoding: 8482 8482 164
+GlifName: trademark
 Width: 405
 Flags: W
 LayerCount: 2
@@ -17748,10 +17954,12 @@ SplineSet
  305 714 l 1,19,-1
  334 714 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: two
 Encoding: 50 50 165
+GlifName: two
 Width: 617
 Flags: W
 TtInstrs:
@@ -17912,10 +18120,12 @@ SplineSet
  250 119 l 1,37,-1
  546 119 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: u
 Encoding: 117 117 166
+GlifName: u
 Width: 505
 Flags: W
 TtInstrs:
@@ -18033,10 +18243,12 @@ SplineSet
  299 5 299 5 284 2.5 c 128,-1,21
  269 0 269 0 253 0 c 0,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uacute
 Encoding: 250 250 167
+GlifName: uacute
 Width: 505
 Flags: W
 TtInstrs:
@@ -18159,10 +18371,12 @@ SplineSet
  324 721 l 1,25,-1
  213 640 l 1,22,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ucircumflex
 Encoding: 251 251 168
+GlifName: ucircumflex
 Width: 505
 Flags: W
 TtInstrs:
@@ -18287,10 +18501,12 @@ SplineSet
  346 629 l 1,27,-1
  255 719 l 1,22,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: udieresis
 Encoding: 252 252 169
+GlifName: udieresis
 Width: 505
 Flags: W
 TtInstrs:
@@ -18418,10 +18634,12 @@ SplineSet
  357 650 l 1,29,-1
  286 650 l 1,26,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ugrave
 Encoding: 249 249 170
+GlifName: ugrave
 Width: 505
 Flags: W
 TtInstrs:
@@ -18544,10 +18762,12 @@ SplineSet
  182 721 l 1,25,-1
  232 771 l 1,22,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: underscore
 Encoding: 95 95 171
+GlifName: underscore
 Width: 500
 Flags: W
 TtInstrs:
@@ -18569,10 +18789,12 @@ SplineSet
  0 -125 l 1,3,-1
  0 -75 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: v
 Encoding: 118 118 172
+GlifName: v
 Width: 505
 Flags: W
 TtInstrs:
@@ -18617,10 +18839,12 @@ SplineSet
  314 591 l 1,6,-1
  434 591 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: w
 Encoding: 119 119 173
+GlifName: w
 Width: 748
 Flags: W
 TtInstrs:
@@ -18672,10 +18896,12 @@ SplineSet
  556 591 l 1,12,-1
  677 591 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: x
 Encoding: 120 120 174
+GlifName: x
 Width: 505
 Flags: W
 TtInstrs:
@@ -18751,10 +18977,12 @@ SplineSet
  71 0 l 1,11,-1
  188 296 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: y
 Encoding: 121 121 175
+GlifName: y
 Width: 505
 Flags: W
 TtInstrs:
@@ -18900,10 +19128,12 @@ SplineSet
  192 591 l 1,34,-1
  192 182 l 2,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ydieresis
 Encoding: 255 255 176
+GlifName: ydieresis
 Width: 505
 Flags: W
 TtInstrs:
@@ -19059,10 +19289,12 @@ SplineSet
  357 650 l 1,42,-1
  286 650 l 1,39,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: z
 Encoding: 122 122 177
+GlifName: z
 Width: 505
 Flags: W
 TtInstrs:
@@ -19159,10 +19391,12 @@ SplineSet
  434 591 l 1,9,-1
  434 470 l 1,0,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: zero
 Encoding: 48 48 178
+GlifName: zero
 Width: 617
 Flags: W
 TtInstrs:
@@ -19305,10 +19539,12 @@ SplineSet
  444 23 444 23 401 4.5 c 128,-1,43
  358 -14 358 -14 309 -14 c 256,22,23
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: A
 Encoding: 65 65 179
+GlifName: A_
 Width: 684
 Flags: W
 TtInstrs:
@@ -19397,10 +19633,12 @@ SplineSet
  269 249 l 1,10,-1
  415 249 l 1,8,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: AE
 Encoding: 198 198 180
+GlifName: A_E_
 Width: 882
 Flags: W
 TtInstrs:
@@ -19537,10 +19775,12 @@ SplineSet
  416 131 l 1,20,-1
  235 131 l 1,4,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: percent
 Encoding: 37 37 181
+GlifName: percent
 Width: 559
 Flags: W
 TtInstrs:
@@ -19813,132 +20053,143 @@ SplineSet
  78 0 l 1,67,-1
  415 712 l 1,64,-1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: f_f
 Encoding: 64256 64256 182
-Width: 1010
+GlifName: f_f
+Width: 750
 VWidth: 0
 GlyphClass: 3
 LayerCount: 2
 Fore
 SplineSet
-533.556640625 596.5546875 m 5
- 495 610 495 610 469.5 584.5 c 4
- 452 567 452 567 452 541 c 6
- 452 417 l 5
- 513 417 l 5
- 513 296 l 5
- 452 296 l 5
- 452 0 l 5
- 331 0 l 5
- 331 541 l 6
- 331 579 331 579 345 612 c 4
- 359 645 359 645 384 670 c 4
- 409 695 409 695 442 709 c 4
- 506 736 506 736 575.9765625 709.875 c 5
- 533.556640625 596.5546875 l 5
+274 597 m 1
+ 261 601.333333333 261 601.333333333 249.555555556 601.333333333 c 0
+ 226.666666667 601.333333333 226.666666667 601.333333333 210 584 c 0
+ 192 567 192 567 192 541 c 2
+ 192 417 l 1
+ 253 417 l 1
+ 253 296 l 1
+ 192 296 l 1
+ 192 0 l 1
+ 71 0 l 1
+ 71 541 l 2
+ 71 579 71 579 85 612 c 0
+ 99 645 99 645 124 670 c 0
+ 149 695 149 695 182 709 c 0
+ 214.603773585 722.754716981 214.603773585 722.754716981 248.764684941 722.754716981 c 0
+ 281.660377358 722.754716981 281.660377358 722.754716981 316 710 c 1
+ 274 597 l 1
 EndSplineSet
-Refer: 101 102 N 1 0 0 1 505 0 2
+Refer: 101 102 N 1 0 0 1 245 0 2
+Validated: 622593
 LCarets2: 1 0
 Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f f
 EndChar
 
 StartChar: uniFB03
 Encoding: 64259 64259 183
-Width: 505
+GlifName: uniF_B_03
+Width: 752
+GlyphClass: 3
 Flags: W
 LayerCount: 2
 Fore
 SplineSet
-26.556640625 596.5546875 m 5,0,1
- -12 610 -12 610 -37.5 584.5 c 4,2,3
- -55 567 -55 567 -55 541 c 6,4,-1
- -55 417 l 5,5,-1
- 6 417 l 5,6,-1
- 6 296 l 5,7,-1
- -55 296 l 5,8,-1
- -55 0 l 5,9,-1
- -176 0 l 5,10,-1
- -176 541 l 6,11,12
- -176 579 -176 579 -162 612 c 132,-1,13
- -148 645 -148 645 -123 670 c 132,-1,14
- -98 695 -98 695 -65 709 c 4,15,16
- -1 736 -1 736 68.9765625 709.875 c 5,17,-1
- 26.556640625 596.5546875 l 5,0,1
-313 0 m 1,18,-1
- 313 417 l 1,19,-1
- 434 417 l 1,20,-1
- 434 0 l 1,21,-1
- 313 0 l 1,18,-1
-313 541 m 1,22,23
- 313 567 313 567 295.5 584.5 c 128,-1,24
- 278 602 278 602 253 602 c 0,25,26
- 227 602 227 602 209.5 584.5 c 128,-1,27
- 192 567 192 567 192 541 c 2,28,-1
- 192 417 l 1,29,-1
- 253 417 l 1,30,-1
- 253 296 l 1,31,-1
- 192 296 l 1,32,-1
- 192 0 l 1,33,-1
- 71 0 l 1,34,-1
- 71 541 l 2,35,36
- 71 579 71 579 85 612 c 128,-1,37
- 99 645 99 645 124 670 c 128,-1,38
- 149 695 149 695 182 709 c 128,-1,39
- 215 723 215 723 253 723 c 0,40,41
- 290 723 290 723 323 709 c 128,-1,42
- 356 695 356 695 381 670 c 128,-1,43
- 406 645 406 645 420 612 c 128,-1,44
- 434 579 434 579 434 541 c 1,45,-1
- 313 541 l 1,22,23
+274 597 m 1,0,1
+ 260.831054688 601.389648438 260.831054688 601.389648438 243.610351562 601.389648438 c 128,-1,2
+ 226.389648438 601.389648438 226.389648438 601.389648438 209.194335938 584.194335938 c 128,-1,3
+ 192 567 192 567 192 541 c 2,4,-1
+ 192 417 l 1,5,-1
+ 253 417 l 1,6,-1
+ 253 296 l 1,7,-1
+ 192 296 l 1,8,-1
+ 192 0 l 1,9,-1
+ 71 0 l 1,10,-1
+ 71 541 l 2,11,12
+ 71 617 71 617 124 670 c 0,13,14
+ 176.72265625 722.72265625 176.72265625 722.72265625 248.59765625 722.72265625 c 0,15,16
+ 281.564453125 722.72265625 281.564453125 722.72265625 315.9765625 709.875 c 1,17,-1
+ 274 597 l 1,0,1
+560 0 m 1,18,-1
+ 560 417 l 1,19,-1
+ 681 417 l 1,20,-1
+ 681 0 l 1,21,-1
+ 560 0 l 1,18,-1
+560 541 m 1,22,23
+ 560 567 560 567 542.5 584.5 c 128,-1,24
+ 525 602 525 602 499.5 602 c 128,-1,25
+ 474 602 474 602 456.5 584.5 c 128,-1,26
+ 439 567 439 567 439 541 c 2,27,-1
+ 439 417 l 1,28,-1
+ 500 417 l 1,29,-1
+ 500 296 l 1,30,-1
+ 439 296 l 1,31,-1
+ 439 0 l 1,32,-1
+ 318 0 l 1,33,-1
+ 318 541 l 2,34,35
+ 318 617 318 617 371 670 c 128,-1,36
+ 424 723 424 723 500 723 c 0,37,38
+ 575 723 575 723 628 670 c 128,-1,39
+ 681 617 681 617 681 541 c 1,40,-1
+ 560 541 l 1,22,23
 EndSplineSet
+Validated: 524289
 LCarets2: 2 0 0
+Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f f i
 EndChar
 
 StartChar: uniFB04
 Encoding: 64260 64260 184
-Width: 505
+GlifName: uniF_B_04
+Width: 752
 Flags: W
 LayerCount: 2
 Fore
 SplineSet
-26.556640625 596.5546875 m 1,0,1
- -12 610 -12 610 -37.5 584.5 c 0,2,3
- -55 567 -55 567 -55 541 c 2,4,-1
- -55 417 l 1,5,-1
- 6 417 l 1,6,-1
- 6 296 l 1,7,-1
- -55 296 l 1,8,-1
- -55 0 l 1,9,-1
- -176 0 l 1,10,-1
- -176 541 l 2,11,12
- -176 579 -176 579 -162 612 c 128,-1,13
- -148 645 -148 645 -123 670 c 128,-1,14
- -98 695 -98 695 -65 709 c 0,15,16
- -1 736 -1 736 68.9765625 709.875 c 1,17,-1
- 26.556640625 596.5546875 l 1,0,1
-253 602 m 1,18,19
- 227 602 227 602 209.5 584.5 c 128,-1,20
- 192 567 192 567 192 541 c 2,21,-1
- 192 417 l 1,22,-1
- 253 417 l 1,23,-1
- 253 296 l 1,24,-1
- 192 296 l 1,25,-1
- 192 0 l 1,26,-1
- 71 0 l 1,27,-1
- 71 541 l 2,28,29
- 71 579 71 579 85 612 c 128,-1,30
- 99 645 99 645 124 670 c 128,-1,31
- 149 695 149 695 182 709 c 128,-1,32
- 215 723 215 723 253 723 c 1,33,-1
- 253 602 l 1,18,19
-313 0 m 1,34,-1
- 313 712 l 1,35,-1
- 434 712 l 1,36,-1
- 434 0 l 1,37,-1
- 313 0 l 1,34,-1
+274 597 m 1,0,1
+ 261 601.333007812 261 601.333007812 249.444335938 601.333007812 c 0,2,3
+ 226.333007812 601.333007812 226.333007812 601.333007812 209 584 c 0,4,5
+ 192 567 192 567 192 541 c 2,6,-1
+ 192 417 l 1,7,-1
+ 253 417 l 1,8,-1
+ 253 296 l 1,9,-1
+ 192 296 l 1,10,-1
+ 192 0 l 1,11,-1
+ 71 0 l 1,12,-1
+ 71 541 l 2,13,14
+ 71 579 71 579 85 612 c 128,-1,15
+ 99 645 99 645 124 670 c 128,-1,16
+ 149 695 149 695 182 709 c 0,17,18
+ 214.603515625 722.754882812 214.603515625 722.754882812 248.764648438 722.754882812 c 0,19,20
+ 281.66015625 722.754882812 281.66015625 722.754882812 316 710 c 1,21,-1
+ 274 597 l 1,0,1
+500 602 m 1,22,23
+ 474 602 474 602 456.5 584.5 c 128,-1,24
+ 439 567 439 567 439 541 c 2,25,-1
+ 439 417 l 1,26,-1
+ 500 417 l 1,27,-1
+ 500 296 l 1,28,-1
+ 439 296 l 1,29,-1
+ 439 0 l 1,30,-1
+ 318 0 l 1,31,-1
+ 318 541 l 2,32,33
+ 318 579 318 579 332 612 c 128,-1,34
+ 346 645 346 645 371 670 c 128,-1,35
+ 396 695 396 695 429 709 c 128,-1,36
+ 462 723 462 723 500 723 c 1,37,-1
+ 500 602 l 1,22,23
+560 0 m 1,38,-1
+ 560 712 l 1,39,-1
+ 681 712 l 1,40,-1
+ 681 0 l 1,41,-1
+ 560 0 l 1,38,-1
 EndSplineSet
+Validated: 524289
+LCarets2: 2 0 0
+Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f f l
 EndChar
 EndChars
 EndSplineFont

@@ -36,13 +36,13 @@ To do
 ## Coverage
 
 Alfphabet Condensed currently provides the following Unicode coverage:
-:   Basic Latin: 95/95 
-:   Latin-1 Supplement: 95/96 
-:   Latin extended A: 3/128
+	*Basic Latin: 95/95 
+	*Latin-1 Supplement: 95/96 
+	*Latin extended A: 3/128
 
 Alfphabet IV currently provides the following Unicode coverage:
-:   Basic Latin: 95/95 
-:   Latin-1 Supplement: 60/96 
+	*Basic Latin: 95/95 
+	*Latin-1 Supplement: 60/96 
 
 ## Information for Contributors
 
@@ -69,7 +69,7 @@ D: Typography
 
 N: Ludi Loiseau  
 E: hello@ludi.be<br/>
-W: http://www.ludi.be<br/>
+W: http://www.ludi.be
 D: Typography
 
 N: Pierre Huyghebaert  
