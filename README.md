@@ -27,7 +27,21 @@ Alfphabet Condensed is a rough merge between Alfphabet II (condensed caps only) 
 
 ## Content of the directory
 
-To do
+Type-I
+	*Type-I Uppercase with Type-V lowercase
+		*UFO & OTF files
+		*SFD working file
+Type-III
+	*Type-III Uppercase with Type-V readapted-lowercase
+		*UFO & OTF files
+		*SFD working file
+Type-IV
+	*Type-IV Uppercase only
+		*UFO & OTF files
+		*SFD working file
+Fontlog  
+
+OFL Licence + FAQ  
 
 ## Known issues and future developments
 
