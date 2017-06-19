@@ -70,7 +70,7 @@ Copyright 1992-2014 Hammerfonts and OSP (Karl Bassil, Nadim Zablit, Pierre Huygh
 
 Alfphabet IV was redrawn by Pierre Huyghebaert and Ludi at Speculoos studio in 2007.
 
-Alfphabet is released under the OFL 1.1 -- http://scripts.sil.org/OFL For information on what you're allowed to change or modify, consult the ofl.txt and ofl-faq.txt files. The ofl-faq also gives a very general rationale and various recommendations regarding why you would want to contribute to the project or make your own version of the font. See the project website for the current trunk and the various branches: http://ospublish.constantvzw.org/foundry/alfphabet
+Alfphabet is released under the OFL 1.1 -- http://scripts.sil.org/OFL For information on what you're allowed to change or modify, consult the ofl.txt and ofl-faq.txt files. The ofl-faq also gives a very general rationale and various recommendations regarding why you would want to contribute to the project or make your own version of the font. See the project git for the current trunk and the various branches: https://gitlab.constantvzw.org/osp/foundry.alfphabet
 
 ## ChangeLog
 
