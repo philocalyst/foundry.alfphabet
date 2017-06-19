@@ -3,7 +3,7 @@ FontName: Alfphabet-I
 FullName: Alfphabet-I
 FamilyName: Alfphabet
 Weight: Book
-Copyright: Copyright (c) 2007-2010, OSP (http://ospublish.constantvzw.org)\nThe Alfphabet family is based on the Belgian road signage (1945-1975, originally from 3M system working for the Marshall plan after the end of the war).
+Copyright: Copyright (c) 2007-2010, OSP (http://osp.kitchen/foundry/)\nThe Alfphabet family is based on the Belgian road signage (1945-1975, originally from 3M system working for the Marshall plan after the end of the war).
 Version: 001.001
 ItalicAngle: 0
 UnderlinePosition: 0
@@ -23,8 +23,8 @@ OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1190643657
-ModificationTime: 1497531710
-PfmFamily: 17
+ModificationTime: 1497869176
+PfmFamily: 33
 TTFWeight: 400
 TTFWidth: 5
 LineGap: 62
@@ -57,7 +57,7 @@ OS2CapHeight: 712
 OS2XHeight: 591
 OS2Vendor: 'pyrs'
 OS2CodePages: 00000001.00000000
-OS2UnicodeRanges: 00000001.00000000.00000000.00000000
+OS2UnicodeRanges: 80000027.40000008.00000000.00000000
 Lookup: 4 0 0 "'clig' Contextual Ligatures in Latin lookup 0" { "'clig' Contextual Ligatures in Latin lookup 0 subtable"  } ['clig' ('latn' <'dflt' > ) ]
 Lookup: 4 0 1 "'liga' Standard Ligatures dans Latin lookup 1" { } ['liga' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
 MarkAttachClasses: 1
@@ -496,7 +496,7 @@ ShortTable: maxp 16
   0
   0
 EndShort
-LangName: 1033 "" "" "Regular" "" "" "001.001" "" "" "Copyright (c) 2007-2010, OSP (http://ospublish.constantvzw.org)" "" "" "" "" "" "http://scripts.sil.org/OFL" "" "Alfphabet-I" "Alfphabet-I"
+LangName: 1033 "" "" "Regular" "" "" "001.001" "" "" "Copyright (c) 2007-2010, OSP (http://osp.kitchen/foundry/)" "" "" "" "" "" "http://scripts.sil.org/OFL" "" "Alfphabet" "Alfphabet-I"
 Encoding: UnicodeBmp
 Compacted: 1
 UnicodeInterp: none
@@ -504,7 +504,7 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 0 19 6
+WinInfo: 19 19 6
 BeginPrivate: 1
 BlueValues 23 [-14 0 591 602 712 727]
 EndPrivate
@@ -7480,7 +7480,7 @@ LayerCount: 2
 Fore
 Refer: 85 176 N 1 0 0 1 79.5 238 2
 Refer: 55 97 N 1 0 0 1 0 0 3
-Validated: 98305
+Validated: 32769
 EndChar
 
 StartChar: asciicircum
@@ -8080,7 +8080,7 @@ LayerCount: 2
 Fore
 Refer: 64 126 N 1 0 0 1 -21 485 2
 Refer: 55 97 N 1 0 0 1 0 0 3
-Validated: 98305
+Validated: 32769
 EndChar
 
 StartChar: b
@@ -9711,7 +9711,7 @@ SplineSet
  71 363 l 1,13,-1
  362 363 l 1,8,-1
 EndSplineSet
-Validated: 524289
+Validated: 1
 EndChar
 
 StartChar: dotaccent
@@ -13545,7 +13545,7 @@ LayerCount: 2
 Fore
 Refer: 64 126 N 1 0 0 1 -49.5 485 2
 Refer: 123 110 N 1 0 0 1 0 0 3
-Validated: 98305
+Validated: 32769
 EndChar
 
 StartChar: numbersign
@@ -20065,26 +20065,26 @@ GlyphClass: 3
 LayerCount: 2
 Fore
 SplineSet
-274 597 m 1
- 261 601.333333333 261 601.333333333 249.555555556 601.333333333 c 0
- 226.666666667 601.333333333 226.666666667 601.333333333 210 584 c 0
- 192 567 192 567 192 541 c 2
- 192 417 l 1
- 253 417 l 1
- 253 296 l 1
- 192 296 l 1
- 192 0 l 1
- 71 0 l 1
- 71 541 l 2
- 71 579 71 579 85 612 c 0
- 99 645 99 645 124 670 c 0
- 149 695 149 695 182 709 c 0
- 214.603773585 722.754716981 214.603773585 722.754716981 248.764684941 722.754716981 c 0
- 281.660377358 722.754716981 281.660377358 722.754716981 316 710 c 1
- 274 597 l 1
+274 597 m 1,0,1
+ 261 601.333333333 261 601.333333333 249.555555556 601.333333333 c 0,2,3
+ 226.666666667 601.333333333 226.666666667 601.333333333 210 584 c 0,4,5
+ 192 567 192 567 192 541 c 2,6,-1
+ 192 417 l 1,7,-1
+ 253 417 l 1,8,-1
+ 253 296 l 1,9,-1
+ 192 296 l 1,10,-1
+ 192 0 l 1,11,-1
+ 71 0 l 1,12,-1
+ 71 541 l 2,13,14
+ 71 579 71 579 85 612 c 0,15,16
+ 99 645 99 645 124 670 c 0,17,18
+ 149 695 149 695 182 709 c 0,19,20
+ 214.603773585 722.754716981 214.603773585 722.754716981 248.764684941 722.754716981 c 0,21,22
+ 281.660377358 722.754716981 281.660377358 722.754716981 316 710 c 1,23,-1
+ 274 597 l 1,0,1
 EndSplineSet
 Refer: 101 102 N 1 0 0 1 245 0 2
-Validated: 622593
+Validated: 32769
 LCarets2: 1 0
 Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f f
 EndChar
@@ -20136,7 +20136,7 @@ SplineSet
  681 617 681 617 681 541 c 1,40,-1
  560 541 l 1,22,23
 EndSplineSet
-Validated: 524289
+Validated: 1
 LCarets2: 2 0 0
 Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f f i
 EndChar
@@ -20187,7 +20187,7 @@ SplineSet
  681 0 l 1,41,-1
  560 0 l 1,38,-1
 EndSplineSet
-Validated: 524289
+Validated: 1
 LCarets2: 2 0 0
 Ligature2: "'clig' Contextual Ligatures in Latin lookup 0 subtable" f f l
 EndChar

@@ -1,4 +1,5 @@
-![alfphabet_condensed_medor](http://ospublish.constantvzw.org/foundry/wp-content/uploads/alfphabet_condensed_medor.png)  
+![alfphabet_condensed_medor](http://ospublish.constantvzw.org/foundry/wp-content/uploads/alfphabet_condensed_medor.png)
+![alfphabet_types](./iceberg/types-alfphabet.png)  
 ![](http://ospublish.constantvzw.org/foundry/wp-content/uploads/Alfphabet-IV-screen-small.png)
 
 ### Historical background
@@ -27,13 +28,13 @@ Alfphabet Condensed is a rough merge between Alfphabet II (condensed caps only) 
 
 ## Content of the directory
 
-- Type-I (Actually Type-I Uppercase with Type-V lowercase)  
+- Type-I (Actually Type-I uppercase with Type-V lowercase)  
     - UFO & OTF files
     - SFD working file
-- Type-III (Actually Type-III Uppercase with Type-V readapted-lowercase)
+- Type-III (Actually Type-III uppercase with Type-V readapted-lowercase)
     - UFO & OTF files
     - SFD working file
-- Type-IV (Type-IV is Uppercase only)
+- Type-IV (Type-IV is uppercase only)
     - UFO & OTF files
     - SFD working file
 
@@ -43,11 +44,18 @@ Alfphabet Condensed is a rough merge between Alfphabet II (condensed caps only) 
 
 ## Known issues and future developments
 
-To do
+- Diacritics need improvement
+
+- Contrast between uppercase and lowercase (Type-I/III) is still quite non-typographic
 
 ## Coverage
 
-- Alfphabet Condensed currently provides the following Unicode coverage:
+- Alfphabet I currently provides the following Unicode coverage:
+    - Basic Latin: 93/95 
+    - Latin-1 Supplement: 66/96 
+    - Latin extended A: 4/128
+
+- Alfphabet III currently provides the following Unicode coverage:
     - Basic Latin: 95/95 
     - Latin-1 Supplement: 95/96 
     - Latin extended A: 3/128
