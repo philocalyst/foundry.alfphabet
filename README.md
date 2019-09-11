@@ -4,10 +4,10 @@
 
 The Alfphabet family is based on the Belgian road signage lettering called ‘Alphabet’ in French and ‘Alfabet’ in Dutch. 
 
-Direct links to download the fonts:
-* [Alfphabet-I.otf (regular)](http://osp.kitchen/api/osp.foundry.alfphabet/cd8588e52342be5f543db07571e5e327d7d26ad4/blob-data/Alfphabet-I.otf)
-* [Alfphabet-III.otf (condensed)](http://osp.kitchen/api/osp.foundry.alfphabet/78cab074aa56a4e3f7c7d0b10aaf6cd14dca9fad/blob-data/Alfphabet-III.otf)
-* [Alfphabet-IV.otf (extended)](http://osp.kitchen/api/osp.foundry.alfphabet/53301035a44a724592c06018a5d5cfb59eee6fd8/blob-data/Alfphabet-IV.otf)
+Direct links to download the fonts:   
+[Alfphabet-I.otf (regular)](http://osp.kitchen/api/osp.foundry.alfphabet/cd8588e52342be5f543db07571e5e327d7d26ad4/blob-data/Alfphabet-I.otf)   
+[Alfphabet-III.otf (condensed)](http://osp.kitchen/api/osp.foundry.alfphabet/78cab074aa56a4e3f7c7d0b10aaf6cd14dca9fad/blob-data/Alfphabet-III.otf)    
+[Alfphabet-IV.otf (extended)](http://osp.kitchen/api/osp.foundry.alfphabet/53301035a44a724592c06018a5d5cfb59eee6fd8/blob-data/Alfphabet-IV.otf)
 
 ### Historical background
 
