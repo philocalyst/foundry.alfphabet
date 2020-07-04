@@ -1,6 +1,6 @@
-![alfphabet_condensed_medor](http://osp.kitchen/api/osp.foundry.crickx/raw/iceberg/alfphabet_condensed_medor.png)
-![alfphabet_types](http://osp.kitchen/api/osp.foundry.crickx/raw/iceberg/types-alfphabet.png)  
-![Alfphabet-IV-screen-small](http://osp.kitchen/api/osp.foundry.crickx/raw/iceberg/cover.png)
+![alfphabet_condensed_medor](http://osp.kitchen/api/osp.foundry.alfphabet/96afc0e26ad8c225a02fd5c3ebe15f3de4364b26/blob-data/alfphabet_condensed_medor.png)
+![alfphabet_types](http://osp.kitchen/api/osp.foundry.alfphabet/9fe59e591cae1d505eb7e0b5184abf80fa900dae/blob-data/types-alfphabet.png)  
+![Alfphabet-IV-screen-small](http://osp.kitchen/api/osp.foundry.alfphabet/da803401285dab263acda0d163930c2d1e550cec/blob-data/cover.png)
 
 The Alfphabet family is based on the Belgian road signage lettering called ‘Alphabet’ in French and ‘Alfabet’ in Dutch. 
 
