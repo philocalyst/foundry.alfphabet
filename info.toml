@@ -15,17 +15,22 @@ description = """\
 name = "Loki Gwynbleidd"
 
 # If you make modifications be sure to add your name, email, web-address and description. This list is sorted by last name in alphabetical order.)
+
 [[contributor]]
 name = "Karl Bassil"
-
-[[contributor]]
-name = "Nadim Zablit"
-
-[[contributor]]
-name = "Ludivine Loiseau"
-website = "http://ospublish.constantvzw.org"
+email = "karl.bassil@mindthegap.com.lb"
+website = "http://www.mindthegap.com.lb"
 
 [[contributor]]
 name = "Pierre Huyghebaert"
 email = "pierre@speculoos.com"
-website = "http://ospublish.constantvzw.org"
+website = "http://www.speculoos.com"
+
+[[contributor]]
+name = "Ludi Loiseau"
+email = "hello@ludi.be"
+website = "http://www.ludi.be"
+
+[[contributor]]
+name = "Nadim Zablit"
+email = "adim.zablit@scopeateliers.com"
