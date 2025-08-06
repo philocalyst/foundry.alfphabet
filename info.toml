@@ -1,7 +1,6 @@
-category = "Display"
 license = "OFL"
-name = "alphabata"
-letterform = "sans-serif"
+family = "alfphabet"
+letterform = "Display"
 summary = "An (almost)sans-serif font with fancy letters. Revival of a typeface from the 1880s"
 description = """\
  The Alfphabet family is based on the Belgian road signage called 'Alphabet' in French and 'Alfabet' in Flemish. It was introduced in 1945 by 3M system working for the Marshall plan after the end of the war. In 1975, it was replaced by the Swiss SNV fonts, but is still in used randomly by the Belgian railroad and Charleroi's metro. In the early nineties, Pierre Huyghebaert was able to copy the original plates just before the split of the national office of the roads 'Fond des Routes' in three regional entities and the burial of the documents deep into regional archives.
